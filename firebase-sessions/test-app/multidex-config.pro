@@ -1,1 +1,2 @@
 -keep class com.google.firebase.** { *; }
+-dontwarn android.os.ProfilingResult
